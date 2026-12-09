@@ -1,0 +1,29 @@
+# Keil uVision
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.dep
+*.bak
+DebugConfig/
+RTE/_*/
+
+# STM32CubeIDE / generic
+Debug/
+Release/
+.settings/
+*.elf
+*.map
+*.list
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
