@@ -12,7 +12,9 @@ Listings/
 *.dep
 *.bak
 DebugConfig/
-RTE/_*/
+**/RTE/_*/
+*.base@*
+build_log.txt
 
 # STM32CubeIDE / generic
 Debug/
