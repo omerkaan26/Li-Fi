@@ -37,10 +37,14 @@ All tests were done on 26 December 2026. Steps and pass limits are in [tx_plan.m
 | CRC-32 test vector | 0x02EE681B | 0x02EE681B | Pass |
 | Typed `hello`, decoded from the capture | 3 correct frames | 3 of 3, CRC correct | Pass |
 | Frame length for 5 characters | 13.6 ms | 13.55 ms from first to last edge | Pass |
-| LED average current, 0x00 repeated | about 99 mA | 91–106 mA | Agrees, driver test still open |
+| LED average current, 0x00 repeated | about 99 mA | 102 mA | Agrees, driver test still open |
 
 - The logic analyser captures are in [docs/tests](tests/). `tools/sr_decode.py` decodes a capture and works out the CRC separately from the firmware.
-- The LED current comes from the DC voltage on the 3.3 Ω resistor. The multimeter read between 0.30 V and 0.35 V while the LED ran for 45 s from the Nucleo's 5 V pin. The board did not reset.
+- The LED current comes from the DC voltage on the 3.3 Ω resistor. The multimeter read 0.337 V, so 0.337 V / 3.3 Ω = 102 mA. The LED ran for 45 s from the Nucleo's 5 V pin and the board did not reset.
+
+<img src="tests/T7_led_current.jpg" width="420" alt="LED on at full current, multimeter reads 0.337 V">
+
+*The transmitter sending 0x00 at full current: Nucleo, LED driver on the breadboard, LED on its star board, and the multimeter on the 3.3 Ω resistor.*
 
 ## Changes since the proposal
 
