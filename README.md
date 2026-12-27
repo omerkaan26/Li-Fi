@@ -68,7 +68,7 @@ tools/           PC-side scripts (terminal, BER test)
 
 | Week | Goal | Status |
 |---|---|---|
-| 1 | LED driver and receiver circuit built; Manchester transmit works | 🟨 Transmitter works ([report](docs/progress_report_1.md)); receiver circuit not built yet |
+| 1 | LED driver and receiver circuit built; Manchester transmit works | 🟨 Both circuits work on breadboards ([report](docs/progress_report_1.md), [light tests](docs/tests/rx_plan.md)); oscilloscope measurements still open |
 | 2 | Decoding and CRC on the receiver; first text from the PC on the TFT | ⬜ |
 | 3 | Commands, servo, motor with PI speed control, alarm, fail-safe | ⬜ |
 | 4 | Tests (bit error rate, distance, power), report, slides, demo | ⬜ |
