@@ -42,6 +42,21 @@ We wanted to be sure that the signal does not come through the wires. We sent ra
 
 The words were the same as the words we sent. So the text really goes through the light.
 
+## Test 3: a long sentence
+
+We sent a sentence with 15 words again and again for 25 seconds:
+
+> merhaba bizim projemiz metinleri sadece beyaz bir LED ile on santimden elli santime kadar yolluyor
+
+One message can have at most 32 characters, so we sent the sentence in 4 parts.
+
+| What we counted | Correct |
+|---|---|
+| Whole sentences | 36 of 36 |
+| Messages (every copy) | 435 of 435 |
+
+No letter was wrong. File: [long_text](long_text.sr)
+
 ## Problems we saw
 
 - When the LED was too close, there was too much light and the signal was bad. Moving the LED away fixed it.
